@@ -36,8 +36,7 @@ git push origin 브랜치명
 PR 템플릿 (PR 제목은 자동으로 써있을 거예요!)
 ```
 제목 | (예시_#1 - Feat: 버튼 컴포넌트 개발)
-본문 | 내용 + close #이슈번호 (close, closes, closed 다 상관 X/ 
-       이 내용을 쓰면 프로젝트 칸반에서 자동으로 in progress 단계로 옮겨지고, 머지되면 자동으로 done으로 이동)
+본문 | 내용 + close #이슈번호 (close, closes, closed 다 상관 X)
 ```
 <br>
 
