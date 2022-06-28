@@ -28,6 +28,8 @@ git add .
 git commit -m '#이슈 번호 - 키워드: 상세 설명'
 git push origin 브랜치명
 ```
+키워드는 [25일 회의록](https://github.com/Likelion-Project-3/yeondu-market/wiki/6%EC%9B%94-25%EC%9D%BC-%ED%9A%8C%EC%9D%98#%ED%82%A4%EC%9B%8C%EB%93%9C) 컨벤션 참고
+
 <br>
 
 ### 4. 깃헙에서 PR 날리고 브랜치 삭제
